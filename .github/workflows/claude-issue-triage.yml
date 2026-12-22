@@ -80,6 +80,9 @@ jobs:
               "### Archivos afectados", "### Solución propuesta" (pasos), "### Riesgos",
               "### Cómo verificar" y, solo si falta información, "### Preguntas abiertas".
               Para una mejora, en "Causa probable" describe el comportamiento actual.
+              Se publica como comentario en el issue: usa GitHub Flavored Markdown válido
+              (encabezados, listas, código en `línea` o en bloques ``` con su lenguaje), sin
+              envolver todo el diagnóstico en un bloque de código.
           # Solo lectura dentro del repo: sin Bash, sin escritura y sin red.
           claude_args: |
             --model claude-sonnet-5-6
